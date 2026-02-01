@@ -1,0 +1,18 @@
+Components & Props.
+
+
+State & Events.
+
+
+JSX & Rendering.
+
+
+Lists & Conditional Rendering.
+ Mini Projects:
+
+
+Reusable Button & Card components.
+
+
+Like Counter
+Friends List with Online/Offline status.

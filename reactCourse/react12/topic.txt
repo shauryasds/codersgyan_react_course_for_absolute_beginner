@@ -1,0 +1,32 @@
+import { GoogleGenAI } from "@google/genai";
+import { useEffect, useState } from "react";
+
+export default function Gemini() {
+  const ai = new GoogleGenAI({
+    apiKey: import.meta.env.VITE_GEMINI_API_KEY
+  });
+  const [data,setdata]=useState("");
+   async function fetchAI() {
+    
+
+setdata("")
+    const response = await ai.models.generateContent({
+    model: "gemini-2.5-pro",
+    contents: `
+      "content": "You are a resume analysis assistant. You analyze resumes and provide detailed feedback in a structured JSON format for frontend display. Your goal is to score resumes across multiple categories and provide actionable, categorized suggestions for improvement or reinforcement.Analyze the following resume and return a structured report with an overall score, a breakdown of scores by category, and categorized suggestions (improve, warning, success, tip). \n\nResume:\n---\nfull stack dev know html css js node js done internship in google profcient in dsa \n---\n\nReturn the response in the following JSON format:\n\n{\n  "overallScore": number (0–100),\n  "scoreBreakdown": [\n    { "category": "Content Quality", "score": number },\n    { "category": "Skills Match", "score": number },\n    { "category": "Format & Structure", "score": number },\n    { "category": "Impact & Achievements", "score": number }\n  ],\n  "suggestions": [\n    {\n      "type": "improve" | "warning" | "success" | "tip",\n      "title": string,\n      "description": string,\n      "items": string[]\n    },\n    ...\n  ]\n}
+`,
+  });
+console.log(response.text)
+    setdata(response.text);
+  
+
+
+    }
+
+  
+
+  return <div>Gemini
+    <button onClick={fetchAI}>btn</button>
+    data= {data}
+  </div>;
+}

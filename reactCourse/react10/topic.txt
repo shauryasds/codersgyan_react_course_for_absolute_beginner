@@ -1,0 +1,11 @@
+Avoiding unnecessary re-renders.
+
+React.memo, useMemo, useCallback.
+
+Mini Projects:
+
+
+Expensive calculation with/without useMemo.
+
+
+Optimized Search filter with useCallback.

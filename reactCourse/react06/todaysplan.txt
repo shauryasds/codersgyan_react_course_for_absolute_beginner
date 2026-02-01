@@ -1,0 +1,17 @@
+Styling in React
+
+
+Inline styles, CSS Modules.
+
+
+Utility-first with Tailwind.
+
+
+Mini Projects:
+
+
+styling of buttons
+
+
+
+Dark/Light toggle with Tailwind.

@@ -1,0 +1,14 @@
+Fetching APIs . done 
+
+
+Handling loading & error states.
+
+
+Lifting state up.
+
+
+Mini Projects:
+
+
+Fetch random joke (useEffect + fetch api ). done 
+
